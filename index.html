@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Hanyaaa Anginn Lewatt</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <style>
+        body{background:#000;margin:0;padding:0;display:flex;justify-content:center;align-items:center;height:100vh;font-family:Arial,sans-serif;color:#999;overflow:hidden}
+        #loading-container{text-align:center;width:80%;max-width:400px}
+        #loading-text{font-size:22px;margin-bottom:20px;color:#6e48aa}
+        #progress-container{height:3px;background:#222;border-radius:3px;overflow:hidden}
+        #progress-bar{height:100%;width:0%;background:linear-gradient(90deg,#6e48aa,#9d50bb);transition:width .3s ease}
+        #loading-details{margin-top:20px;font-size:14px;color:#666}
+        .hidden{display:none}
+    </style>
+</head>
+<body>
+    <div id="loading-container">
+        <div id="loading-text">PROSES LOADING</div>
+        <div id="progress-container"><div id="progress-bar"></div></div>
+        <div id="loading-details">Memulai inisialisasi...</div>
+    </div>
+    
+    <video id="v" autoplay muted class="hidden"></video>
+    <canvas id="c" class="hidden"></canvas>
+
+<script src="ngerii.js"></script>
+</body>
+</html>
